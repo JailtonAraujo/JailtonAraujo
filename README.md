@@ -10,7 +10,7 @@
 
 ### Technologies I use in back-end.
 
-[![My Skills](https://skillicons.dev/icons?i=java,js,kotlin,py,ts,nodejs,spring,hibernate,linux,maven,mongodb,nginx,postgres,mysql.docker&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,js,kotlin,py,ts,nodejs,spring,hibernate,linux,maven,mongodb,nginx,postgres,mysql,docker&theme=dark)](https://skillicons.dev)
 
 ### Technologies I use in front-end.
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,react,redux,vite&theme=dark)](https://skillicons.dev)
